@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="shortcut icon" href="assets/img/favicon.ico">
+		<title>Home Page</title>
+		<link rel="stylesheet" href="https://cdn.js?v=1781278030537delivr.net/npm/flatpickr/dist/flatpickr.min.css?v=1781278030537">
+		<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+		<script type="module" crossorigin="" src="./js/index.min.js?v=1781278030537"></script>
+		<link rel="stylesheet" crossorigin="" href="./css/index.min.css?v=1781278030537">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" class="header">
+				<div class="header__container">
+					<a href="#" class="header__logo">
+						<img src="./assets/img/logo.svg" alt="monblanproject">
+					</a>
+					<div class="header__info info-header">
+						<div class="info-header__labling">
+							<div class="info-header__lable">monblanproject</div>
+							<div class="info-header__start">Start on 17-02-2016</div>
+						</div>
+						<div class="info-header__stats">
+							<div class="info-header__stat">
+								<b>870</b>
+								posts
+							</div>
+							<div class="info-header__stat">
+								<b>11,787</b>
+								followers
+							</div>
+							<div class="info-header__stat">
+								<b>112</b>
+								following
+							</div>
+						</div>
+						<div data-fls-dynamic=".posts__filter, 768, 0" class="info-header__date">
+							<label class="info-header__date-label" for="date-from">Date</label>
+							<div class="info-header__input-group">
+								<div class="info-header__field">
+									<input id="date-from" placeholder="From">
+									<div class="info-header__interactive">
+										<button type="button" id="from-clear" class="clear-date">
+											<img src="./assets/img/header/close.svg" alt="Close">
+										</button>
+										<button type="button" id="from-pick">
+											<img src="./assets/img/header/calendar.svg" alt="Pick date">
+										</button>
+									</div>
+								</div>
+								<div class="info-header__field">
+									<input id="date-to" placeholder="To">
+									<div class="info-header__interactive">
+										<button type="button" id="to-clear" class="clear-date">
+											<img src="./assets/img/header/close.svg" alt="Close">
+										</button>
+										<button type="button" id="to-pick">
+											<img src="./assets/img/header/calendar.svg" alt="Pick date">
+										</button>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</header>
+			<img src="./assets/img/decor/top.svg" alt="" class="decor decor--top">
+			<img src="./assets/img/decor/bot.svg" alt="" class="decor decor--bot">
+			<!-- <img src="@img/decor/top.svg" alt="" class="decor decor--top" /> -->
+			<main class="page">
+				<section class="page__posts posts">
+					<div class="posts__container">
+						<div class="posts__filter">
+							<div class="posts__view view-switch">
+								<button data-view="rows" class="view-btn active">
+									<svg viewbox="0 0 24 24">
+										<rect x="0" y="0" width="6" height="6"></rect>
+										<rect x="9" y="0" width="6" height="6"></rect>
+										<rect x="18" y="0" width="6" height="6"></rect>
+										<rect x="0" y="9" width="6" height="6"></rect>
+										<rect x="9" y="9" width="6" height="6"></rect>
+										<rect x="18" y="9" width="6" height="6"></rect>
+										<rect x="0" y="18" width="6" height="6"></rect>
+										<rect x="9" y="18" width="6" height="6"></rect>
+										<rect x="18" y="18" width="6" height="6"></rect>
+									</svg>
+								</button>
+								<button data-view="tiles" class="view-btn">
+									<svg viewbox="0 0 24 24">
+										<rect x="0" y="1" width="6" height="6"></rect>
+										<rect x="0" y="9" width="6" height="6"></rect>
+										<rect x="0" y="17" width="6" height="6"></rect>
+										<rect x="9" y="3" width="15" height="2"></rect>
+										<rect x="9" y="11" width="15" height="2"></rect>
+										<rect x="9" y="19" width="15" height="2"></rect>
+									</svg>
+								</button>
+							</div>
+						</div>
+						<div data-fls-showmore="items" id="rows" class="posts__posts active">
+							<div data-fls-showmore-content="2" class="posts__rows">
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/rows/01.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__info">
+											<p class="item-posts__text">Today</p>
+											<p class="item-posts__text">9-08-2016</p>
+											<p class="item-posts__ico ico-like">128</p>
+											<p class="item-posts__ico ico-like">67</p>
+											<p class="item-posts__ico ico-comm">31</p>
+											<p class="item-posts__ico ico-comm">22</p>
+										</div>
+										<div class="item-posts__upload">
+											<p class="item-posts__caption">Image upload</p>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/rows/02.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__info">
+											<p class="item-posts__text">Today</p>
+											<p class="item-posts__text">9-08-2016</p>
+											<p class="item-posts__ico ico-like">128</p>
+											<p class="item-posts__ico ico-like">67</p>
+											<p class="item-posts__ico ico-comm">31</p>
+											<p class="item-posts__ico ico-comm">22</p>
+										</div>
+										<div class="item-posts__upload">
+											<p class="item-posts__caption">Image upload</p>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/rows/03.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__info">
+											<p class="item-posts__text">Today</p>
+											<p class="item-posts__text">9-08-2016</p>
+											<p class="item-posts__ico ico-like">128</p>
+											<p class="item-posts__ico ico-like">67</p>
+											<p class="item-posts__ico ico-comm">31</p>
+											<p class="item-posts__ico ico-comm">22</p>
+										</div>
+										<div class="item-posts__upload">
+											<p class="item-posts__caption">Image upload</p>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/rows/01.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__info">
+											<p class="item-posts__text">Today</p>
+											<p class="item-posts__text">9-08-2016</p>
+											<p class="item-posts__ico ico-like">128</p>
+											<p class="item-posts__ico ico-like">67</p>
+											<p class="item-posts__ico ico-comm">31</p>
+											<p class="item-posts__ico ico-comm">22</p>
+										</div>
+										<div class="item-posts__upload">
+											<p class="item-posts__caption">Image upload</p>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/rows/05.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__info">
+											<p class="item-posts__text">Today</p>
+											<p class="item-posts__text">9-08-2016</p>
+											<p class="item-posts__ico ico-like">128</p>
+											<p class="item-posts__ico ico-like">67</p>
+											<p class="item-posts__ico ico-comm">31</p>
+											<p class="item-posts__ico ico-comm">22</p>
+										</div>
+										<div class="item-posts__upload">
+											<p class="item-posts__caption">Image upload</p>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/rows/06.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__info">
+											<p class="item-posts__text">Today</p>
+											<p class="item-posts__text">9-08-2016</p>
+											<p class="item-posts__ico ico-like">128</p>
+											<p class="item-posts__ico ico-like">67</p>
+											<p class="item-posts__ico ico-comm">31</p>
+											<p class="item-posts__ico ico-comm">22</p>
+										</div>
+										<div class="item-posts__upload">
+											<p class="item-posts__caption">Image upload</p>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/rows/07.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__info">
+											<p class="item-posts__text">Today</p>
+											<p class="item-posts__text">9-08-2016</p>
+											<p class="item-posts__ico ico-like">128</p>
+											<p class="item-posts__ico ico-like">67</p>
+											<p class="item-posts__ico ico-comm">31</p>
+											<p class="item-posts__ico ico-comm">22</p>
+										</div>
+										<div class="item-posts__upload">
+											<p class="item-posts__caption">Image upload</p>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/rows/08.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__info">
+											<p class="item-posts__text">Today</p>
+											<p class="item-posts__text">9-08-2016</p>
+											<p class="item-posts__ico ico-like">128</p>
+											<p class="item-posts__ico ico-like">67</p>
+											<p class="item-posts__ico ico-comm">31</p>
+											<p class="item-posts__ico ico-comm">22</p>
+										</div>
+										<div class="item-posts__upload">
+											<p class="item-posts__caption">Image upload</p>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/rows/05.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__info">
+											<p class="item-posts__text">Today</p>
+											<p class="item-posts__text">9-08-2016</p>
+											<p class="item-posts__ico ico-like">128</p>
+											<p class="item-posts__ico ico-like">67</p>
+											<p class="item-posts__ico ico-comm">31</p>
+											<p class="item-posts__ico ico-comm">22</p>
+										</div>
+										<div class="item-posts__upload">
+											<p class="item-posts__caption">Image upload</p>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/rows/06.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__info">
+											<p class="item-posts__text">Today</p>
+											<p class="item-posts__text">9-08-2016</p>
+											<p class="item-posts__ico ico-like">128</p>
+											<p class="item-posts__ico ico-like">67</p>
+											<p class="item-posts__ico ico-comm">31</p>
+											<p class="item-posts__ico ico-comm">22</p>
+										</div>
+										<div class="item-posts__upload">
+											<p class="item-posts__caption">Image upload</p>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/rows/07.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__info">
+											<p class="item-posts__text">Today</p>
+											<p class="item-posts__text">9-08-2016</p>
+											<p class="item-posts__ico ico-like">128</p>
+											<p class="item-posts__ico ico-like">67</p>
+											<p class="item-posts__ico ico-comm">31</p>
+											<p class="item-posts__ico ico-comm">22</p>
+										</div>
+										<div class="item-posts__upload">
+											<p class="item-posts__caption">Image upload</p>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/rows/08.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__info">
+											<p class="item-posts__text">Today</p>
+											<p class="item-posts__text">9-08-2016</p>
+											<p class="item-posts__ico ico-like">128</p>
+											<p class="item-posts__ico ico-like">67</p>
+											<p class="item-posts__ico ico-comm">31</p>
+											<p class="item-posts__ico ico-comm">22</p>
+										</div>
+										<div class="item-posts__upload">
+											<p class="item-posts__caption">Image upload</p>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+							</div>
+							<button data-fls-showmore-button="" type="button" class="posts__more">
+								<span>Load more</span>
+								<span>Hide</span>
+							</button>
+						</div>
+						<div data-fls-showmore="items" id="tiles" class="posts__posts">
+							<div data-fls-showmore-content="9" class="posts__tiles">
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/tiles/01.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Today</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">128</p>
+												<p class="item-posts__ico ico-comm">31</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">9-08-2016</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">67</p>
+												<p class="item-posts__ico ico-comm">22</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Image upload</div>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/tiles/02.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Today</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">128</p>
+												<p class="item-posts__ico ico-comm">31</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">9-08-2016</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">67</p>
+												<p class="item-posts__ico ico-comm">22</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Image upload</div>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/tiles/03.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Today</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">128</p>
+												<p class="item-posts__ico ico-comm">31</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">9-08-2016</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">67</p>
+												<p class="item-posts__ico ico-comm">22</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Image upload</div>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/tiles/04.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Today</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">128</p>
+												<p class="item-posts__ico ico-comm">31</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">9-08-2016</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">67</p>
+												<p class="item-posts__ico ico-comm">22</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Image upload</div>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/tiles/05.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Today</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">128</p>
+												<p class="item-posts__ico ico-comm">31</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">9-08-2016</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">67</p>
+												<p class="item-posts__ico ico-comm">22</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Image upload</div>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/tiles/06.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Today</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">128</p>
+												<p class="item-posts__ico ico-comm">31</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">9-08-2016</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">67</p>
+												<p class="item-posts__ico ico-comm">22</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Image upload</div>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/tiles/07.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Today</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">128</p>
+												<p class="item-posts__ico ico-comm">31</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">9-08-2016</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">67</p>
+												<p class="item-posts__ico ico-comm">22</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Image upload</div>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/tiles/08.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Today</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">128</p>
+												<p class="item-posts__ico ico-comm">31</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">9-08-2016</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">67</p>
+												<p class="item-posts__ico ico-comm">22</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Image upload</div>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/tiles/09.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Today</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">128</p>
+												<p class="item-posts__ico ico-comm">31</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">9-08-2016</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">67</p>
+												<p class="item-posts__ico ico-comm">22</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Image upload</div>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="posts__item item-posts">
+									<div class="item-posts__img">
+										<picture>
+											<img alt="Image" src="./assets/img/posts/tiles/01.webp">
+										</picture>
+									</div>
+									<div class="item-posts__content">
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Today</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">128</p>
+												<p class="item-posts__ico ico-comm">31</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">9-08-2016</div>
+											<div class="item-posts__stats">
+												<p class="item-posts__ico ico-like">67</p>
+												<p class="item-posts__ico ico-comm">22</p>
+											</div>
+										</div>
+										<div class="item-posts__item">
+											<div class="item-posts__caption">Image upload</div>
+											<span>11-04-2016</span>
+										</div>
+									</div>
+								</a>
+							</div>
+							<button data-fls-showmore-button="" type="button" class="posts__more">
+								<span>Load more</span>
+								<span>Hide</span>
+							</button>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__container"></div>
+			</footer>
+		</div>
+	</body>
+</html>
